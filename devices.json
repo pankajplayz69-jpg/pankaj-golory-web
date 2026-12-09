@@ -1,0 +1,74 @@
+{
+  "8546112340": {
+    "unique_device_id": "Google|02882829-1f19-4f04-ba28-5cba4b94cecd",
+    "client_ip": "103.212.144.10",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "755ed8fac454bfa22b0abec7b64dc574": {
+    "unique_device_id": "Google|02882829-1f19-4f04-ba28-5cba4b94cecd",
+    "client_ip": "103.212.144.10",
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "gpu_renderer": "Adreno (TM) 618",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "8546112386": {
+    "unique_device_id": "Google|e3ae5673-df6a-4740-a1af-2936202e24c7",
+    "client_ip": "117.211.89.20",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "2848ef5e0d13c5fc1a3c61cbefe70d95": {
+    "unique_device_id": "Google|e3ae5673-df6a-4740-a1af-2936202e24c7",
+    "client_ip": "117.211.89.20",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "8546112441": {
+    "unique_device_id": "Google|d16c8e8e-ab91-4a66-b021-5614c2c9619c",
+    "client_ip": "49.36.128.45",
+    "brand": "OnePlus",
+    "model": "OnePlus CPH2411",
+    "gpu_renderer": "Adreno (TM) 730",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "84cc4d09c89c88a68252a43be0209a70": {
+    "unique_device_id": "Google|d16c8e8e-ab91-4a66-b021-5614c2c9619c",
+    "client_ip": "49.36.128.45",
+    "brand": "OnePlus",
+    "model": "OnePlus CPH2411",
+    "gpu_renderer": "Adreno (TM) 730",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "8546112480": {
+    "unique_device_id": "Google|5d50ce31-a88b-4414-9e28-e08161452539",
+    "client_ip": "49.36.128.45",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "43b66efd71233abaf7f4f6c64d5a5921": {
+    "unique_device_id": "Google|5d50ce31-a88b-4414-9e28-e08161452539",
+    "client_ip": "49.36.128.45",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  }
+}

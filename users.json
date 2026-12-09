@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "b2102e8d324260eb02efc840c8566eab4c8068f89b86d3a0ff759396ed4acbc6",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796820330.375997
+  },
+  "pankaj": {
+    "password": "7c78eea7a591b0c8a4dad680372e35ca12e11cffdac5c69a39700c8014fbcc82",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3053423779",
+        "clan_id": "3053423779",
+        "count": 4,
+        "region": "IND",
+        "at": 1796820426.7255166
+      }
+    ],
+    "created": 1796820374.3413846
+  }
+}
